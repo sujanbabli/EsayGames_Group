@@ -1,5 +1,4 @@
 using EasyGames.Data;                // ? for ApplicationDbContext
-using Microsoft.EntityFrameworkCore; // ? for EF Coreeeeee
 
 var builder = WebApplication.CreateBuilder(args);
 
